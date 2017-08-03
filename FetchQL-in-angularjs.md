@@ -53,7 +53,8 @@ angular.module('app.services', [])
   .service('AngularFetchQL', AngularFetchQL);
 
 // app.js
-AngularFetchQL.query()
+var ql = new AngularFetchQL();
+ql.query()
     .then((response) => {
         /**
          * In this way, all queries' promises will be deferred by $q,
