@@ -1,4 +1,4 @@
-![FetchQL](fetchql_logo.png)
+# FetchQL
 
 [![npm](https://img.shields.io/npm/v/fetchql.svg?style=flat-square)](https://www.npmjs.com/package/fetchql)
 [![Build Status](https://travis-ci.org/gucheen/fetchql.svg?branch=master)](https://travis-ci.org/gucheen/fetchql)
